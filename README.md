@@ -8,4 +8,4 @@ The website for Salt (grainofsalt.shop), by Grain of Salt LLC.
 * Plain HTML and CSS. No build step. Netlify publishes the repo root.
 * The waitlist uses Netlify Forms. The form is named `waitlist`.
 * Fonts (Instrument Sans, Geist Mono) are hosted in `fonts/` under the SIL Open Font License. The site makes no third party requests.
-Live at grainofsalt.shop
+Live at grainofsalt.shop.
